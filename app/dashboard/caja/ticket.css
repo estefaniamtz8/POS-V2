@@ -1,0 +1,72 @@
+/* Estilos generales del ticket */
+.ticket {
+  width: 80mm;
+  font-family: "Courier New", monospace;
+  color: #000;
+  background: white;
+  padding: 10px;
+  font-size: 12px;
+}
+
+.ticket-header {
+  text-align: center;
+  border-bottom: 1px dashed #000;
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+}
+
+.ticket-header h2 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.ticket-items {
+  border-bottom: 1px dashed #000;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+}
+
+.ticket-items div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.ticket-total {
+  font-weight: bold;
+  text-align: right;
+  margin-top: 6px;
+  border-top: 1px dashed #000;
+  padding-top: 4px;
+}
+
+.ticket-footer {
+  text-align: center;
+  font-size: 11px;
+  margin-top: 6px;
+  border-top: 1px dashed #000;
+  padding-top: 6px;
+}
+
+/* ====== MODO IMPRESIÓN ====== */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  .printable, .printable * {
+    visibility: visible !important;
+  }
+
+  .printable {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 80mm;
+  }
+
+  /* Quitar márgenes del navegador */
+  @page {
+    margin: 0;
+    size: 80mm auto;
+  }
+}
